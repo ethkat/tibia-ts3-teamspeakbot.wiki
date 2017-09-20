@@ -1,0 +1,1 @@
+So you need a new feature like? something you like to add, like `private message all the admins when XXX login`, thats cool and for sure people will like it, the only thing you need to do, its [create a new issue](https://help.github.com/articles/creating-an-issue/) and i will take care of it
